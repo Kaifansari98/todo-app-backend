@@ -37,6 +37,7 @@ model Task {
   title       String
   description String?
   status      TaskStatus @default(PENDING)
+  dueDate     DateTime?
 
   assignedToId String
   assignedTo   User   @relation(fields: [assignedToId], references: [id], onDelete: Cascade)
